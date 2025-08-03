@@ -1,0 +1,25 @@
+/* Estilos a todo el documento */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0;
+}
+
+/* Estilos a la sección de información personal,
+la descripción sobre mi y  */
+header,
+main,
+footer {
+    padding: 1rem;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Estilos a la foto */
+img {
+    max-width: 50%;
+    height: auto;
+    border-radius: 8px;
+}
